@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://qinix.com/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://qinix.com/product</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://qinix.com/product/review-workflow</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://qinix.com/product/ask-regulatory</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://qinix.com/product/reporting</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://qinix.com/use-cases</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://qinix.com/use-cases/compliance-teams</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://qinix.com/use-cases/marketing-operations</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://qinix.com/use-cases/enterprise-operators</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://qinix.com/use-cases/multi-brand-groups</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://qinix.com/about</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://qinix.com/regulatory-library</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://qinix.com/pricing</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://qinix.com/compliance</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://qinix.com/blog</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://qinix.com/blog/igaming-ad-compliance-guide-2025</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://qinix.com/blog/ai-ad-copy-generator-igaming</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://qinix.com/blog/ukgc-advertising-rules-breakdown</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://qinix.com/blog/meta-google-gambling-ad-policies</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://qinix.com/blog/responsible-gambling-messaging-ads</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://qinix.com/blog/brazil-igaming-regulation-2025</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://qinix.com/integrations</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://qinix.com/docs</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://qinix.com/help</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://qinix.com/updates</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://qinix.com/contact</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://qinix.com/security</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://qinix.com/api</loc><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://qinix.com/careers</loc><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://qinix.com/press</loc><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://qinix.com/community</loc><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://qinix.com/privacy</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://qinix.com/terms</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+</urlset>

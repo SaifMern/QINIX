@@ -1,0 +1,56 @@
+project_id = "lhylqhvbptoumrbsirhx"
+
+[functions.mcp]
+verify_jwt = false
+
+[functions.generate-ad-copy]
+verify_jwt = false
+
+[functions.regulatory-monitor]
+verify_jwt = false
+
+[functions.generate-training-quiz]
+verify_jwt = false
+
+[functions.scrape-competitor-ads]
+verify_jwt = false
+
+[functions.create-checkout]
+verify_jwt = false
+
+[functions.customer-portal]
+verify_jwt = false
+
+[functions.list-invoices]
+verify_jwt = false
+
+[functions.check-subscription]
+verify_jwt = false
+
+[functions.stripe-webhook]
+verify_jwt = false
+
+[functions.check-url-health]
+verify_jwt = false
+
+[functions.discover-subpages]
+verify_jwt = false
+
+[functions.translate-ad-copy]
+verify_jwt = false
+
+[functions.regulatory-chat]
+verify_jwt = false
+
+[functions.regulatory-chat-public]
+verify_jwt = false
+
+[functions.extract-brand-from-url]
+verify_jwt = false
+
+[functions.extract-brand-from-doc]
+verify_jwt = false
+
+[functions.analyze-reg-impact]
+verify_jwt = false
+

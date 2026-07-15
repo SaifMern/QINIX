@@ -1,0 +1,36 @@
+# QINIX
+
+> Compliance review workflow optimization tool for iGaming marketing teams. Streamline ad approvals, stay audit-ready, and save 70+ hours per month. Your team makes the decisions; QINIX documents every step.
+
+QINIX helps iGaming operators, affiliates and agencies run their ad-approval process: a centralised review queue, AI-assisted drafting, a Knowledge Base of policies and territory rules, conversational regulatory Q&A (Ask Regulatory), regulatory change monitoring, and an immutable audit trail. QINIX does not guarantee legal compliance — reviewers make every decision and QINIX documents the reasoning.
+
+## Pages
+
+- [Home](/): Product overview and key benefits.
+- [Pricing](/pricing): Plans for operators, affiliates and agencies.
+- [Compliance](/compliance): How the review workflow works.
+- [Integrations](/integrations): Google Ads, Meta, X and regulatory sources.
+- [Documentation](/docs): Product documentation.
+- [API](/api): Programmatic access (roadmap).
+- [Help Center](/help): FAQs and support.
+- [Updates](/updates): Product changelog.
+- [Security](/security): Security posture and certifications.
+- [Contact](/contact): Talk to the team.
+
+## Blog
+
+- [Blog](/blog): Articles on iGaming ad review, audits and approvals.
+- [iGaming Ad Compliance Guide 2025](/blog/igaming-ad-compliance-guide-2025)
+- [AI Ad Copy Generator for iGaming](/blog/ai-ad-copy-generator-igaming)
+- [UKGC Advertising Rules Breakdown](/blog/ukgc-advertising-rules-breakdown)
+- [Meta & Google Gambling Ad Policies](/blog/meta-google-gambling-ad-policies)
+- [Responsible Gambling Messaging in Ads](/blog/responsible-gambling-messaging-ads)
+- [Brazil iGaming Regulation 2025](/blog/brazil-igaming-regulation-2025)
+
+## Optional
+
+- [Careers](/careers)
+- [Press](/press)
+- [Community](/community)
+- [Privacy](/privacy)
+- [Terms](/terms)

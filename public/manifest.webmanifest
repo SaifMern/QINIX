@@ -1,0 +1,23 @@
+{
+  "name": "QINIX iGaming Compliance",
+  "short_name": "QINIX",
+  "description": "Compliance review workflow for iGaming marketing teams.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#202020",
+  "theme_color": "#202020",
+  "icons": [
+    {
+      "src": "/pwa-qinix-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/pwa-qinix-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

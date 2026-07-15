@@ -1,0 +1,1 @@
+UPDATE plans SET formats_enabled = ARRAY['google_ads_search_rsa', 'meta_feed', 'x_post', 'promo_email', 'push_notification', 'sms'] WHERE slug IN ('starter', 'pro', 'business', 'enterprise');
